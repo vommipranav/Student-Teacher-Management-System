@@ -1,0 +1,135 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Aial', sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: black;
+}
+
+/* Navbar */
+.navsection {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    color: white;
+    margin-right: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ffd700;
+}
+
+/* Container */
+.table-wrapper {
+    background: #ffffff;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.table-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.table-title h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #444;
+}
+
+/* Button */
+.btn {
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+    border: none;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table thead {
+    background: #f1f5ff;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+table tbody tr:hover {
+    background: #f9fbff;
+}
+
+/* Action buttons */
+.edit {
+    color: #f4b400;
+    margin-right: 10px;
+}
+
+.delete {
+    color: #e74c3c;
+}
+
+/* Pagination */
+.pagination {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.pagination a {
+    padding: 6px 12px;
+    margin: 2px;
+    background: #ddd;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.pagination a.active {
+    background: #5b86e5;
+    color: white;
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.modal-header {
+    border-bottom: none;
+}
+
+.modal-title {
+    font-weight: bold;
+}
